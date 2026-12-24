@@ -18,7 +18,7 @@ body {
 .hero-shade {
   background:
     linear-gradient(to bottom, rgb(0 0 0 / 55%), transparent 9rem),
-    radial-gradient(ellipse min(46rem, 74%) 46% at 50% 50%,
+    radial-gradient(ellipse 66% 46% at 50% 50%,
       rgb(0 0 0 / 56%) 0%, rgb(0 0 0 / 45%) 48%, transparent 100%),
     linear-gradient(to top, rgb(0 0 0 / 25%), transparent 8rem);
 }
