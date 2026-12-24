@@ -93,7 +93,7 @@ function App() {
       </nav>
 
       {/* Hero Section */}
-      <header className="relative h-screen flex items-center justify-center overflow-hidden">
+      <header className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden pt-24 pb-20">
         <div className="absolute inset-0">
           <img
             src={IMAGES.hero}
@@ -102,6 +102,9 @@ function App() {
           />
           <div className="absolute inset-0 bg-linear-to-b from-black/45 via-black/65 to-black/55"></div>
         </div>
+        <p className="relative z-10 mb-6 rounded-sm border border-amber-900/45 bg-amber-50 px-4 py-2 text-sm font-bold tracking-wide text-amber-950 shadow-lg xl:absolute xl:left-[clamp(2rem,7vw-3rem,12rem)] xl:top-[45%] xl:mb-0 xl:-rotate-8">
+          Maquette non officielle
+        </p>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <div className="mb-6 inline-flex items-center bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 text-white/90 text-sm">
             <span className="mr-2">🌿</span>
