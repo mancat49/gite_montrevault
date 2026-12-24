@@ -102,7 +102,7 @@ function App() {
           />
           <div className="absolute inset-0 bg-linear-to-b from-black/45 via-black/65 to-black/55"></div>
         </div>
-        <p className="relative z-10 mb-8 -rotate-5 rounded-sm border-4 border-red-800 bg-red-50 px-4 py-2 text-lg font-extrabold tracking-tight text-red-900 shadow-xl shadow-black/30 sm:px-5 sm:py-3 sm:text-xl min-[1440px]:absolute min-[1440px]:top-[45%] min-[1440px]:left-[clamp(1.75rem,4vw-1.75rem,7rem)] min-[1440px]:mb-0 min-[1440px]:-rotate-11 min-[1440px]:text-[length:clamp(1.5rem,1.65vw,2.25rem)]">
+        <p className="relative z-10 mb-8 -rotate-5 rounded-sm border-4 border-red-800 bg-red-50 px-4 py-2 text-lg font-extrabold tracking-tight text-red-900 shadow-xl shadow-black/30 sm:px-5 sm:py-3 sm:text-xl min-[90rem]:absolute min-[90rem]:top-[45%] min-[90rem]:left-[clamp(1.75rem,4vw-1.75rem,7rem)] min-[90rem]:mb-0 min-[90rem]:-rotate-11 min-[90rem]:text-[length:clamp(1.5rem,1.65vw,2.25rem)]">
           Maquette non officielle
         </p>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
