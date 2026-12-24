@@ -114,7 +114,7 @@ function App() {
             Votre cocon au cœur de la nature, dans les Mauges
           </p>
           <p className="text-base sm:text-lg text-white mb-10 max-w-2xl mx-auto font-medium leading-relaxed">
-            Gîte de charme pour 12 personnes à Montrevault-sur-Èvre (49) • 4 chambres • À 30 min du Puy du Fou
+            Gîte pour 12 personnes à Montrevault-sur-Èvre, dans les Mauges (Maine-et-Loire) • 4 chambres • À 30 min du Puy du Fou
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="#contact" className="bg-emerald-700 text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-emerald-800 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
@@ -376,19 +376,15 @@ function App() {
                 ))}
               </div>
               <p className="text-white/90 text-lg leading-relaxed mb-6 italic">
-                "1 semaine avec 6 enfants pour des vacances à la campagne : l'accueil n'aurait pas pu être meilleur ! 
-                Le gîte est propre, bien équipé et au calme. La proximité de la ferme est un plus quand on voyage 
-                avec des petits citadins et que dire des propriétaires à part qu'ils sont au top ! 
-                Encore merci pour vos conseils, votre disponibilité et votre gentillesse. 
-                Les enfants ont adoré leurs séjours...et les adultes aussi !"
+                Cette famille a apprécié le calme, la propreté du gîte et ses équipements. La proximité de la ferme et les conseils des propriétaires ont contribué au plaisir du séjour.
               </p>
               <div className="flex items-center">
                 <div className="w-10 h-10 bg-emerald-600 rounded-full flex items-center justify-center font-bold">
-                  A
+                  F
                 </div>
                 <div className="ml-3">
-                  <p className="font-medium">Anaïs L.</p>
-                  <p className="text-sm text-white/60">Séjour en famille</p>
+                  <p className="font-medium">Une famille</p>
+                  <p className="text-sm text-white/60">Avis reformulé</p>
                 </div>
               </div>
             </div>
@@ -402,18 +398,15 @@ function App() {
                 ))}
               </div>
               <p className="text-white/90 text-lg leading-relaxed mb-6 italic">
-                "Un gîte magnifique, spacieux et parfaitement équipé. Le cadre est exceptionnel, 
-                au calme, entouré de nature. Les propriétaires sont très accueillants et de bons conseils 
-                pour les activités. Nous avons passé un séjour inoubliable entre amis ! 
-                Nous reviendrons sans hésiter."
+                Ce groupe d’amis a apprécié l’espace, les équipements et le calme du gîte. L’accueil et les idées de sorties ont marqué leur séjour.
               </p>
               <div className="flex items-center">
                 <div className="w-10 h-10 bg-emerald-600 rounded-full flex items-center justify-center font-bold">
-                  M
+                  G
                 </div>
                 <div className="ml-3">
-                  <p className="font-medium">Marie & Amis</p>
-                  <p className="text-sm text-white/60">Séjour entre amis</p>
+                  <p className="font-medium">Un groupe d’amis</p>
+                  <p className="text-sm text-white/60">Avis reformulé</p>
                 </div>
               </div>
             </div>

@@ -2,9 +2,9 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-export default defineConfig({
-  plugins: [react(), tailwindcss()],
-  base: '/gite/',
+export default defineConfig(({ mode }) => ({
+  plugins: [react(), tailwindcss(), githubPagesRobots()],
+  base: mode === 'github-pages' ? '/gite_montrevault/' : '/',
   server: {
     host: "0.0.0.0",
     port: 3000,
@@ -13,4 +13,16 @@ export default defineConfig({
       port: 3000,
     },
   },
-});
+}));
+
+function githubPagesRobots() {
+  return {
+    name: "github-pages-robots",
+    apply: (_, { mode }) => mode === "github-pages",
+    transformIndexHtml() {
+      return [
+        { tag: "meta", attrs: { name: "robots", content: "noindex, nofollow" } },
+      ];
+    },
+  };
+}
