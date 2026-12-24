@@ -100,12 +100,12 @@ function App() {
             alt="Gîte Le Trait d'Union - Location vacances au cœur des Mauges, Maine-et-Loire"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-linear-to-b from-black/45 via-black/65 to-black/55"></div>
+          <div className="hero-shade absolute inset-0" aria-hidden="true" />
         </div>
         <p className="relative z-10 mb-8 -rotate-5 rounded-sm border-4 border-red-800 bg-red-50 px-4 py-2 text-lg font-extrabold tracking-tight text-red-900 shadow-xl shadow-black/30 sm:px-5 sm:py-3 sm:text-xl min-[90rem]:absolute min-[90rem]:top-[45%] min-[90rem]:left-[clamp(1.75rem,4vw-1.75rem,7rem)] min-[90rem]:mb-0 min-[90rem]:-rotate-11 min-[90rem]:text-[length:clamp(1.5rem,1.65vw,2.25rem)]">
           Maquette non officielle
         </p>
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <div className="hero-copy relative z-10 text-center px-4 max-w-4xl mx-auto">
           <div className="mb-6 inline-flex items-center bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 text-white/90 text-sm">
             <span className="mr-2">🌿</span>
             <span>Label Accueil Paysan</span>
