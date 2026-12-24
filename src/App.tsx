@@ -10,6 +10,11 @@ const IMAGES = {
   cuisine: 'https://image.qwenlm.ai/generated-images/3a97fe9e-a27b-42d6-8baf-6e6b61b3c33f/_result.png',
 };
 
+const DRONE_VIEW = {
+  medium: new URL('./assets/gite-vue-aerienne-1600.webp', import.meta.url).href,
+  large: new URL('./assets/gite-vue-aerienne-2400.webp', import.meta.url).href,
+};
+
 function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -96,9 +101,12 @@ function App() {
       <header className="relative flex min-h-svh flex-col items-center justify-center overflow-hidden pt-24 pb-20">
         <div className="absolute inset-0">
           <img
-            src={IMAGES.hero}
-            alt="Gîte Le Trait d'Union - Location vacances au cœur des Mauges, Maine-et-Loire"
-            className="w-full h-full object-cover"
+            src={DRONE_VIEW.large}
+            srcSet={`${DRONE_VIEW.medium} 1600w, ${DRONE_VIEW.large} 2400w`}
+            sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+            alt="Vue aérienne du gîte en pierre, de sa terrasse et de la campagne environnante"
+            fetchPriority="high"
+            className="h-full w-full object-cover object-[51%_center]"
           />
           <div className="hero-shade absolute inset-0" aria-hidden="true" />
         </div>
